@@ -31,6 +31,10 @@ title: Teaching
           <a href="https://pi.xiaoyunyuan.net/sjtu-cs0502-vibe-coding/" class="pub-link-btn" target="_blank" rel="noopener noreferrer">2026 Course Homepage / 2026 课程主页</a>
           <span>Course overview, tutorials, projects, and feedback.</span>
         </div>
+        <div class="class-box">
+          <a href="https://pi.xiaoyunyuan.net/sjtu-cs0502-vibe-coding/exam-review/" class="pub-link-btn" target="_blank" rel="noopener noreferrer">Final Exam Review / 期末复习重点</a>
+          <span>14 讲知识点整理：知识地图、重点条目、课件配图与在线实验入口。</span>
+        </div>
       </div>
     </div>
 
