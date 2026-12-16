@@ -65,6 +65,13 @@ layout: page
     </div>
 
     <div class="news-item">
+      <span class="news-date">Dec. 16, 2026</span>
+      <span class="news-badge">New</span>
+      To test AI models, I built <strong>AI fit</strong>, a lightweight, AI-powered fitness tracking app. Feedback and PRs are welcome!
+      <a href="http://aifit.xiaoyunyuan.net/" class="news-btn">AI fit</a>
+    </div>
+
+    <div class="news-item">
       <span class="news-date">Aug. 25, 2026</span>
       <span class="news-badge">New</span>
       We have released the project page and code for <strong>PAGS: Autofocusing Photoacoustic Tomography via Speed-of-Sound-Adaptive Gaussian Splatting</strong>.

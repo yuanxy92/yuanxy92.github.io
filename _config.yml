@@ -54,6 +54,9 @@ links:
     url: /interns/
   - title: Teaching
     url: /teaching/
+  - title: AI fit
+    url: http://aifit.xiaoyunyuan.net/
+    external: true
   # - title: Startups
   #   url: /startups/
   # - title: Blogs
