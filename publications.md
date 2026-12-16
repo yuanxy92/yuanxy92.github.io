@@ -78,7 +78,7 @@ title: Publications
           Minchong Chen*, <span class="pub-highlight">Xiaoyun Yuan*✉</span>, Minyu Cao, Jianing Zhang, Jun Zhang, Shuyang Liu✉, Xiaokang Yang
         </div>
         <div>
-          <span class="pub-venue">arXiv:2607.24110</span>
+          <span class="pub-venue highlight">IEEE TPAMI, accepted</span>
         </div>
         <div class="pub-links">
           <a href="https://xiaoyunyuan.net/index.html?project=beyondfusion" class="pub-link-btn">Project Page</a>

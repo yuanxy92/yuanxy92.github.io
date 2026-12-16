@@ -57,6 +57,14 @@ layout: page
   <div class="achievement-card">
     <!-- 最新 X 条（默认显示，带完整按钮） -->
     <div class="news-item">
+      <span class="news-date">Dec. 16, 2026</span>
+      <span class="news-badge">New</span>
+      Our paper <strong>BeyondFusion: Self-Aligned Latent Diffusion for Calibration-Free Infrared Super-Resolution and Infrared-Visible Fusion</strong> has been accepted by <strong>IEEE TPAMI</strong>.
+      <a href="https://xiaoyunyuan.net/index.html?project=beyondfusion" class="news-btn">Project Page</a>
+      <a href="https://arxiv.org/abs/2607.24110" class="news-btn">arXiv</a>
+    </div>
+
+    <div class="news-item">
       <span class="news-date">Aug. 25, 2026</span>
       <span class="news-badge">New</span>
       We have released the project page and code for <strong>PAGS: Autofocusing Photoacoustic Tomography via Speed-of-Sound-Adaptive Gaussian Splatting</strong>.
