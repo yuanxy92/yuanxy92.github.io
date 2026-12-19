@@ -20,6 +20,50 @@ title: Publications
   <div class="section-spacing">
     <h2 class="unified-heading-block">Recent Publications</h2>
 
+    <!-- CLEMENS -->
+    <div class="achievement-card pub-card">
+      <div class="pub-thumbnail">
+        <img src="/mypaper/paper_icon/clemens.jpg" alt="CLEMENS teaser">
+      </div>
+      <div class="pub-content">
+        <a href="https://xiaoyunyuan.net/index.html?project=clemens" class="pub-title">
+          CLEMENS: Controllable Learning for Multi-Degradation Image Restoration and Enhancement with Selectivity
+        </a>
+        <div class="pub-authors">
+          Qiyu Yang, Fayang Liu, Tingyu Yang, Yuchen Zhang, Yuan Cheng, <span class="pub-highlight">Xiaoyun Yuan✉</span>
+        </div>
+        <div>
+          <span class="pub-venue">arXiv:2612.12441</span>
+        </div>
+        <div class="pub-links">
+          <a href="https://xiaoyunyuan.net/index.html?project=clemens" class="pub-link-btn">Project Page</a>
+          <a href="https://arxiv.org/abs/2612.12441" class="pub-link-btn">arXiv</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- LeDet -->
+    <div class="achievement-card pub-card">
+      <div class="pub-thumbnail">
+        <img src="/mypaper/paper_icon/ledet.jpg" alt="LeDet accuracy-latency trade-off">
+      </div>
+      <div class="pub-content">
+        <a href="https://xiaoyunyuan.net/index.html?project=ledet" class="pub-title">
+          LeDet: Low-Latency Event-Wise Detection of Small Objects
+        </a>
+        <div class="pub-authors">
+          Feiyu Ji, Tianxiang Huang, Xiaojun Wei, Lei Han, Mengqi Ji, Xiaokang Yang, <span class="pub-highlight">Xiaoyun Yuan✉</span>
+        </div>
+        <div>
+          <span class="pub-venue">arXiv:2612.12418</span>
+        </div>
+        <div class="pub-links">
+          <a href="https://xiaoyunyuan.net/index.html?project=ledet" class="pub-link-btn">Project Page</a>
+          <a href="https://arxiv.org/abs/2612.12418" class="pub-link-btn">arXiv</a>
+        </div>
+      </div>
+    </div>
+
     <!-- PAGS -->
     <div class="achievement-card pub-card">
       <div class="pub-thumbnail">
@@ -33,7 +77,7 @@ title: Publications
           Jiarui Ge, Jintao Ma, Bangxu Fan, Jinyan Zhang, Xiaokang Yang, Shuai Na✉, <span class="pub-highlight">Xiaoyun Yuan✉</span>
         </div>
         <div>
-          <span class="pub-venue">arXiv 2026</span>
+          <span class="pub-venue highlight">Visual Intelligence, accepted</span>
         </div>
         <div class="pub-links">
           <a href="https://xiaoyunyuan.net/index.html?project=pags" class="pub-link-btn">Project Page</a>
@@ -85,6 +129,28 @@ title: Publications
           <a href="https://pan.sjtu.edu.cn/web/share/365c881396aeeafd63269b1ca4ca1f6f" class="pub-link-btn">Data and Model</a>
           <a href="https://github.com/work-submit/3MTI/tree/extension" class="pub-link-btn">Code</a>
           <a href="https://arxiv.org/abs/2607.24110" class="pub-link-btn">arXiv</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- FS-DVS -->
+    <div class="achievement-card pub-card">
+      <div class="pub-thumbnail">
+        <img src="/mypaper/paper_icon/fsdvs.png" alt="FS-DVS logo">
+      </div>
+      <div class="pub-content">
+        <a href="https://xiaoyunyuan.net/index.html?project=fsdvs" class="pub-title">
+          FS-DVS: A Frequency-Selective Dynamic Visual Sensing Paradigm for Enhancing Information Completeness
+        </a>
+        <div class="pub-authors">
+          Feiyu Ji, Xiaokang Yang, <span class="pub-highlight">Xiaoyun Yuan✉</span>
+        </div>
+        <div>
+          <span class="pub-venue">arXiv:2606.06856</span>
+        </div>
+        <div class="pub-links">
+          <a href="https://xiaoyunyuan.net/index.html?project=fsdvs" class="pub-link-btn">Project Page</a>
+          <a href="https://arxiv.org/abs/2606.06856" class="pub-link-btn">arXiv</a>
         </div>
       </div>
     </div>
