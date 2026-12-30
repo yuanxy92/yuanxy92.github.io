@@ -1,0 +1,81 @@
+---
+import Base from '../layouts/Base.astro';
+
+const faculty = [
+  {
+    name: 'Xiaoyun Yuan',
+    photo: '/images/imgs/xiaoyun_yuan.png',
+    note: 'Associate Professor · Team leader',
+    href: 'https://pi.xiaoyunyuan.net/',
+  },
+];
+
+const phd = [
+  { name: 'Feiyu Ji', photo: '/images/imgs/team/feiyu_ji.jpg', note: 'Co-supervised with Prof. Xiaokang Yang' },
+  { name: 'Minchong Chen', photo: '/images/imgs/team/default.jpg', note: '' },
+  { name: 'Yuchen Zhang', photo: '/images/imgs/team/yuchen_zhang.jpg', note: '' },
+];
+
+const undergrads = [
+  'Jiayi Zhu',
+  'Hao Ma',
+  'Yuting Cao',
+  'Tianxiang Huang',
+  'Tingyu Yang',
+  'Honghe Ren',
+  'Junzhe Wan',
+  'Jiarui Ge',
+  'Xiang Li',
+  'Qiyu Yang',
+  'Fayang Liu',
+  'Weiqi Gao',
+  'Minyu Cao',
+];
+---
+
+<Base title="Team" description="Team members of Xiaoyun Yuan at Shanghai Jiao Tong University.">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="kicker">OpticAI Lab · SJTU</p>
+      <h1>Team</h1>
+      <p class="page-lede">Faculty, Ph.D. students and undergraduate researchers.</p>
+    </header>
+
+    <section class="sec" style="padding-top:26px">
+      <div class="sec-head"><h2>Faculty</h2></div>
+      <div class="team-grid">
+        {
+          faculty.map((m) => (
+            <div class="member">
+              <a href={m.href} target="_blank" rel="noopener noreferrer"><img src={m.photo} alt={m.name} /></a>
+              <strong>{m.name}</strong>
+              <span>{m.note}</span>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head"><h2>Ph.D. Students</h2></div>
+      <div class="team-grid">
+        {
+          phd.map((m) => (
+            <div class="member">
+              <img src={m.photo} alt={m.name} loading="lazy" />
+              <strong>{m.name}</strong>
+              {m.note && <span>{m.note}</span>}
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="sec">
+      <div class="sec-head"><h2>Undergraduate Students</h2></div>
+      <div class="name-grid">
+        {undergrads.map((name) => <div class="member"><strong>{name}</strong></div>)}
+      </div>
+    </section>
+  </div>
+</Base>

@@ -1,0 +1,71 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base title="Optical Computing" description="Optical computing research: Monet, DANTE and a photonic neuromorphic architecture for lifelong learning.">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="kicker">Research · 03</p>
+      <h1>Optical Computing</h1>
+    </header>
+
+    <div class="prose centered">
+      <p>
+        Existing optical computing architectures are mainly single-channel due to the lack of advanced optical
+        connection and interaction operators, solving simple tasks such as hand-written digit classification,
+        saliency detection, etc. The limited computing capacity and scalability of single-channel ONNs restrict
+        the optical implementation of advanced machine vision. Herein, we develop Monet: a multichannel optical
+        neural network architecture for a universal multiple-input multiple-channel optical computing based on a
+        novel projection-interference-prediction framework where the inter- and intra- channel connections are
+        mapped to optical interference and diffraction. In our Monet, optical interference patterns are generated
+        by projecting and interfering the multichannel inputs in a shared domain. These patterns encoding the
+        correspondences together with feature embeddings are iteratively produced through the
+        projection-interference process to predict the final output optically. For the first time, Monet validates
+        that multichannel processing properties can be optically implemented with high-efficiency, enabling
+        real-world intelligent multichannel-processing tasks solved via optical computing, including 3D/motion
+        detections.
+      </p>
+      <figure><img src="/images/imgs/optical_computing/monet.webp" alt="Monet" style="width:80%" /></figure>
+      <div class="video-frame">
+        <video controls preload="metadata" playsinline src="/videos/optical_computing/monet.mp4"></video>
+      </div>
+
+      <p>
+        Besides, training large-scale diffractive networks faces challenges due to the computational and memory
+        costs of optical diffraction modeling. Here, we present DANTE, a dual-neuron optical-artificial learning
+        architecture. Optical neurons model the optical diffraction, while artificial neurons approximate the
+        intensive optical-diffraction computations with lightweight functions. DANTE also improves convergence by
+        employing iterative global artificial-learning steps and local optical-learning steps. In simulation
+        experiments, DANTE successfully trains large-scale ONNs with 150 million neurons on ImageNet, previously
+        unattainable, and accelerates training speeds significantly on the CIFAR-10 benchmark compared to
+        single-neuron learning. In physical experiments, we develop a two-layer ONN system based on DANTE, which
+        can effectively extract features to improve the classification of natural images.
+      </p>
+      <figure><img src="/images/imgs/optical_computing/dante.webp" alt="DANTE" style="width:80%" /></figure>
+      <div class="video-frame">
+        <video controls preload="metadata" playsinline src="/videos/optical_computing/Dante_MNIST.mp4"></video>
+      </div>
+
+      <p>
+        Additionally, we innovate a reconfigurable lifelong-learning optical neural network (L2ONN), for
+        highly-integrated tens-of-task machine intelligence with elaborated algorithm-hardware co-design.
+        Benefiting from the inherent sparsity and parallelism in massive photonic connections, L2ONN learns each
+        single task by adaptively activating sparse photonic neuron connections in the coherent light field, while
+        incrementally acquiring expertise on various tasks by gradually enlarging the activation. L2ONN avoided
+        the catastrophic forgetting issue of photonic computing, owning versatile skills on challenging
+        tens-of-tasks (vision classification, voice recognition, medical diagnosis, etc.) with a single model.
+      </p>
+      <figure><img src="/images/imgs/optical_computing/photonic_life_long.webp" alt="L2ONN" style="width:80%" /></figure>
+
+      <h3>Publications and links</h3>
+      <ul>
+        <li><a href="https://www.nature.com/articles/s41467-023-42984-y" target="_blank" rel="noopener noreferrer">Training large-scale optoelectronic neural networks with dual-neuron optical-artificial learning</a>, <strong>Nature Communications</strong> 2023.</li>
+        <li><a href="https://www.nature.com/articles/s41377-024-01395-4" target="_blank" rel="noopener noreferrer">Photonic neuromorphic architecture for tens-of-task lifelong learning</a>, <strong>Light: Science &amp; Applications</strong> 2024.</li>
+        <li><a href="https://www.nature.com/articles/s41377-022-00945-y" target="_blank" rel="noopener noreferrer">A multichannel optical computing architecture for advanced machine vision</a>, <strong>Light: Science &amp; Applications</strong> 2022.</li>
+        <li><a href="https://www.tsinghua.edu.cn/info/1175/107842.htm" target="_blank" rel="noopener noreferrer">大规模光电智能计算</a></li>
+        <li><a href="https://www.tsinghua.edu.cn/info/1175/110491.htm" target="_blank" rel="noopener noreferrer">智能光计算终身学习架构</a></li>
+        <li><a href="https://mp.weixin.qq.com/s?__biz=MzA3ODY2MTkxMw==&amp;mid=2651330921&amp;idx=1&amp;sn=fcc2f4baf959a3e0b52e77b9175922bd&amp;chksm=8443e91fb33460099c6a729246c69ed978536082648a029638920300a5c43dfb280cc4f6f87e&amp;scene=27" target="_blank" rel="noopener noreferrer">多通道光电计算赋能光场智能感知</a></li>
+      </ul>
+    </div>
+  </div>
+</Base>

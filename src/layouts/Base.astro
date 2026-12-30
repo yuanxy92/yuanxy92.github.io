@@ -1,0 +1,91 @@
+---
+import '@fontsource-variable/newsreader';
+import '@fontsource-variable/newsreader/wght-italic.css';
+import '@fontsource-variable/inter';
+import '@fontsource-variable/jetbrains-mono';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Key of the active nav item: about | publications | hobbies | interns | teaching */
+  active?: string;
+}
+
+const {
+  title,
+  description = 'Xiaoyun Yuan — Associate Professor, Artificial Intelligence Institute, Shanghai Jiao Tong University. Computer vision, computational imaging, photoacoustic tomography, optical computing.',
+  active,
+} = Astro.props;
+
+const nav = [
+  { key: 'about', label: 'About', href: '/' },
+  { key: 'publications', label: 'Publications', href: '/publications/' },
+  { key: 'lab', label: 'Lab', href: 'https://xiaoyunyuan.net/', external: true },
+  { key: 'hobbies', label: 'Hobbies', href: '/hobbies/' },
+  { key: 'interns', label: 'Interns', href: '/interns/' },
+  { key: 'teaching', label: 'Teaching', href: '/teaching/' },
+  { key: 'aifit', label: 'AI fit', href: 'http://aifit.xiaoyunyuan.net/', external: true },
+];
+
+const fullTitle = title === 'Home' ? 'Xiaoyun Yuan · Shanghai Jiao Tong University' : `${title} · Xiaoyun Yuan`;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="author" content="Xiaoyun Yuan" />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" type="image/png" href="/images/imgs/xiaoyun_yuan.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Xiaoyun Yuan" />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="generator" content={Astro.generator} />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="wordmark" href="/">Xiaoyun Yuan</a>
+        <nav class="topnav" aria-label="Main">
+          {
+            nav.map((item) => (
+              <a
+                href={item.href}
+                aria-current={active === item.key ? 'page' : undefined}
+                target={item.external ? '_blank' : undefined}
+                rel={item.external ? 'noopener noreferrer' : undefined}
+              >
+                {item.label}
+                {item.external && ' ↗'}
+              </a>
+            ))
+          }
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <slot />
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <span>© {year} Xiaoyun Yuan · Shanghai Jiao Tong University</span>
+        <nav aria-label="More pages">
+          <a href="/team/">Team</a>
+          <a href="/research/">Research</a>
+          <a href="/publications/">Publications</a>
+          <a href="https://github.com/yuanxy92" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,38 @@
+---
+import type { NewsItem } from '../data/news';
+
+interface Props {
+  items: NewsItem[];
+}
+
+const { items } = Astro.props;
+const external = (href: string) => /^https?:/.test(href);
+---
+
+<ul class="news">
+  {
+    items.map((item) => (
+      <li>
+        <time>{item.date}</time>
+        <p>
+          {item.fresh && <i class="new" aria-hidden="true" />}
+          <Fragment set:html={item.html} />
+          {item.links?.map((link, i) => (
+            <>
+              {i === 0 ? ' ' : ' · '}
+              <a
+                class="inline"
+                href={link.href}
+                target={external(link.href) ? '_blank' : undefined}
+                rel={external(link.href) ? 'noopener noreferrer' : undefined}
+              >
+                {link.label}
+                {external(link.href) ? ' ↗' : ''}
+              </a>
+            </>
+          ))}
+        </p>
+      </li>
+    ))
+  }
+</ul>

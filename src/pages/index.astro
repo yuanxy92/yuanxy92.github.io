@@ -1,0 +1,117 @@
+---
+import Base from '../layouts/Base.astro';
+import NewsList from '../components/NewsList.astro';
+import PublicationItem from '../components/PublicationItem.astro';
+import { recentNews, archivedNews } from '../data/news';
+import { recentPubs } from '../data/publications';
+
+const selected = ['clemens', 'beyondfusion', 'ledet', 'nature2025']
+  .map((slug) => recentPubs.find((p) => p.slug === slug)!)
+  .filter(Boolean);
+---
+
+<Base title="Home" active="about">
+  <div class="wrap">
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <p class="kicker">
+          Associate Professor<br />
+          Artificial Intelligence Institute · Shanghai Jiao Tong University
+        </p>
+        <h1>Xiaoyun Yuan<small>袁肖赟</small></h1>
+        <p class="intro">
+          Xiaoyun Yuan is an Associate Professor at the Artificial Intelligence Institute, School of
+          Computer Science, Shanghai Jiao Tong University. He was previously a postdoctoral researcher
+          in the <a href="https://www.luvision.net/" target="_blank" rel="noopener noreferrer">Sigma lab</a>,
+          Department of Electronic Engineering, Tsinghua University. He received his B.S. from the
+          University of Science and Technology of China in 2014 and his Ph.D. from the Hong Kong
+          University of Science and Technology in 2020. Dr. Yuan has published approximately 20 academic
+          papers in leading journals and conferences, including <em>Nature</em>, <em>Nature Biomedical
+          Engineering</em>, <em>Nature Communications</em>, <em>Light: Science &amp; Applications</em>,
+          IEEE TPAMI, SIGGRAPH, ICCV, CVPR, and other leading venues. He serves on the Young Editorial
+          Board of <a href="https://www.sciencedirect.com/journal/ioptics" target="_blank" rel="noopener noreferrer"><em>iOptics</em></a>{' '}
+          and as an Associate Editor of <a href="https://signalprocessingsociety.org/publications-resources/ieee-transactions-multimedia/editorial-board" target="_blank" rel="noopener noreferrer"><em>IEEE Transactions on Multimedia (TMM)</em></a>{' '}
+          and <a href="https://ieee-cas.org/committee/ieee-transactions-circuits-and-systems-video-technology-tcsvt-editorial-board" target="_blank" rel="noopener noreferrer"><em>IEEE Transactions on Circuits and Systems for Video Technology (TCSVT)</em></a>.
+          His research interests lie in computer vision, computational imaging, photoacoustic tomography,
+          and optical computing. Notably, his work on human brain functional photoacoustic tomography
+          earned the Best Paper Award at SPIE Photonics West 2021.
+        </p>
+        <div class="contact-line">
+          <a href="/CV/Xiaoyun_Yuan_IEEE_Editorial_Technical_CV.pdf" target="_blank" rel="noopener noreferrer">Curriculum Vitae ↗</a><span>·</span>
+          <a href="https://github.com/yuanxy92" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span>·</span>
+          <a href="https://scholar.google.com/citations?user=MrEV0uwAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar ↗</a><span>·</span>
+          <a href="https://xiaoyunyuan.net/" target="_blank" rel="noopener noreferrer">OpticAI Lab ↗</a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="/images/imgs/Xiaoyun2.jpg" alt="Xiaoyun Yuan" />
+        <figcaption><span>SJTU · 2026</span><span>yuanxiaoyun@sjtu.edu.cn</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- OPENINGS -->
+    <div class="openings">
+      <span class="label">Openings</span>
+      <div>
+        <p><strong>长期招收本科实习生</strong> — 欢迎对计算机视觉、计算成像、AI+光学、人工智能感兴趣的同学<a href="/interns/">联系我</a>。</p>
+        <p><strong>课题组招收 2027 级专硕一名</strong>，欢迎有意者联系。</p>
+      </div>
+    </div>
+
+    <!-- NEWS -->
+    <section class="sec">
+      <div class="sec-head">
+        <h2>News</h2>
+        <span class="aside">Selected updates · 2023 – 2026</span>
+      </div>
+      <NewsList items={recentNews} />
+      <details class="more">
+        <summary>More news ({archivedNews.length})</summary>
+        <NewsList items={archivedNews} />
+      </details>
+    </section>
+
+    <!-- SELECTED PUBLICATIONS -->
+    <section class="sec">
+      <div class="sec-head">
+        <h2>Selected Publications</h2>
+        <a class="aside" href="/publications/">All publications →</a>
+      </div>
+      {selected.map((pub) => <PublicationItem pub={pub} />)}
+    </section>
+
+    <!-- FOLLOW -->
+    <section class="sec">
+      <div class="sec-head"><h2>Follow</h2></div>
+      <div class="follow">
+        <p>
+          We run an official WeChat public account and Xiaohongshu account where we regularly share
+          updates on our team's work and discuss cutting-edge research ideas. Welcome to follow us!
+        </p>
+        <div class="qr">
+          <figure>
+            <img src="/images/imgs/wechat_opticAI.jpg" alt="WeChat QR code" />
+            <figcaption>微信公众号<br />OpticAI lab 光影所</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/imgs/opticAI光影所.png" alt="OpticAI Lab logo" />
+            <figcaption>光影所 Logo</figcaption>
+          </figure>
+          <figure>
+            <img src="/images/imgs/xiaohongshu.png" alt="Xiaohongshu QR code" />
+            <figcaption>小红书 · Hunter</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="visitors">
+        <span>Visitors</span>
+        <img
+          src="https://s01.flagcounter.com/map/tVNZ/size_s/txt_000000/border_CCCCCC/pageviews_1/viewers_0/flags_0/"
+          alt="Flag Counter"
+          loading="lazy"
+        />
+      </div>
+    </section>
+  </div>
+</Base>

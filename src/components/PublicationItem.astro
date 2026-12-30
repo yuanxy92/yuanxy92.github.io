@@ -1,0 +1,47 @@
+---
+import type { Pub } from '../data/publications';
+
+interface Props {
+  pub: Pub;
+}
+
+const { pub } = Astro.props;
+const external = (href: string) => /^https?:/.test(href);
+---
+
+<article class="pub">
+  <img class="pub-thumb" src={pub.thumb} alt={pub.title} loading="lazy" />
+  <div>
+    <h3>
+      {pub.titleHref ? (
+        <a
+          href={pub.titleHref}
+          target={external(pub.titleHref) ? '_blank' : undefined}
+          rel={external(pub.titleHref) ? 'noopener noreferrer' : undefined}
+        >
+          {pub.title}
+        </a>
+      ) : (
+        pub.title
+      )}
+    </h3>
+    <p class="authors" set:html={pub.authorsHtml} />
+    <p class="venue">
+      {pub.venue}
+      {pub.note && <span>{pub.note}</span>}
+    </p>
+    <div class="plinks">
+      {
+        pub.links.map((link) => (
+          <a
+            href={link.href}
+            target={external(link.href) ? '_blank' : undefined}
+            rel={external(link.href) ? 'noopener noreferrer' : undefined}
+          >
+            {link.label}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</article>

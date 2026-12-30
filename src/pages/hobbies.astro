@@ -1,0 +1,104 @@
+---
+import Base from '../layouts/Base.astro';
+
+const running = [
+  {
+    tag: '2025.12.06',
+    title: 'PB! 10km 跑进 1 小时！',
+    images: [
+      '/images/imgs/fitness_running/2025_winter_1206_1.jpg',
+      '/images/imgs/fitness_running/2025_winter_1206_3.jpg',
+      '/images/imgs/fitness_running/2025_winter_1206_2.jpg',
+      '/images/imgs/fitness_running/2025_winter_1206_4.jpg',
+    ],
+    desc: '2025年12月6日，PB! PB! 今年没好好训练，但是居然PB了，进了一小时（PS，去年虽然官方成绩也进了1小时，但是赛道短了200多米）。果然DDL是第一生产力。明年争取再进步几分钟。',
+  },
+  {
+    tag: '2025.11.29',
+    title: '被4分配速大佬带崩',
+    images: [
+      '/images/imgs/fitness_running/2025_winter_1129_2.jpg',
+      '/images/imgs/fitness_running/2025_winter_1129_3.jpg',
+      '/images/imgs/fitness_running/2025_winter_1129_1.jpg',
+    ],
+    desc: '2025年11月29日，今年没好好训练。开局又被4分配速的大佬带了1公里给带崩了。下周129吸取教训。',
+  },
+  {
+    tag: '2024.12.08',
+    title: '教工10km PR',
+    images: [
+      '/images/imgs/fitness_running/2024_winter_1208_1.jpg',
+      '/images/imgs/fitness_running/2024_winter_1208_2.jpg',
+    ],
+    desc: '2024年12月8日，经过几个月三天打鱼，两天晒网的训练，怒拿男子教工10 km组最后一名。大家水平都太高了，10公里保持4分多的配速。我已经尽力跑了个人PR了，第二圈5 km开足马力，配速比第一圈都快了。后面继续努力，争取下一届有进步。',
+  },
+];
+
+const fitness = [
+  {
+    tag: 'Training',
+    title: 'Pushing Limits',
+    images: [
+      '/images/gifs/fitness1.gif',
+      '/images/gifs/fitness2.gif',
+      '/images/gifs/fitness3.gif',
+      '/images/imgs/xiaoyun_ziqi_ba.jpg',
+    ],
+    desc: '运动能让我清空思绪、舒展身心，也让我拥有直面一切挑战的底气。我十分享受不断突破自我、超越极限的感觉。此前我常在清华园内的 BA 综合体能馆训练，那里氛围极佳。场馆氛围轻松融洽，身边同好友善热忱，训练时满满的活力总能让人备受鼓舞。',
+  },
+];
+
+const cols = (n: number) => (n >= 4 ? '' : n === 3 ? 'cols-3' : 'cols-2');
+---
+
+<Base title="Hobbies" active="hobbies" description="Running and fitness — hobbies of Xiaoyun Yuan.">
+  <div class="wrap">
+    <header class="page-head">
+      <p class="kicker">Off the clock</p>
+      <h1>Hobbies</h1>
+      <p class="page-lede">Running and fitness — where I clear my head and keep pushing limits.</p>
+    </header>
+
+    <section class="sec" style="padding-top:26px">
+      <div class="sec-head">
+        <h2>Running</h2>
+        <span class="aside">10 km · half training logs</span>
+      </div>
+      {
+        running.map((item) => (
+          <article class="hobby">
+            <span class="tag">{item.tag}</span>
+            <h3>{item.title}</h3>
+            <div class={`gallery ${cols(item.images.length)}`}>
+              {item.images.map((src) => (
+                <img src={src} alt={item.title} loading="lazy" />
+              ))}
+            </div>
+            <p>{item.desc}</p>
+          </article>
+        ))
+      }
+    </section>
+
+    <section class="sec">
+      <div class="sec-head">
+        <h2>Fitness</h2>
+        <span class="aside">Strength training</span>
+      </div>
+      {
+        fitness.map((item) => (
+          <article class="hobby">
+            <span class="tag">{item.tag}</span>
+            <h3>{item.title}</h3>
+            <div class={`gallery ${cols(item.images.length)}`}>
+              {item.images.map((src) => (
+                <img src={src} alt={item.title} loading="lazy" />
+              ))}
+            </div>
+            <p>{item.desc}</p>
+          </article>
+        ))
+      }
+    </section>
+  </div>
+</Base>
