@@ -22,7 +22,7 @@ astro.config.mjs   site URL + redirects (/lab → https://xiaoyunyuan.net/)
 ## Commands
 
 ```bash
-npm install        # Node 22+
+npm install        # Node 24 recommended (Astro 7 requires >= 22.23.4)
 npm run dev        # local preview at http://localhost:4321
 npm run build      # static output in dist/
 npm run preview    # serve dist/ locally
@@ -43,5 +43,7 @@ kept. `/lab/` and `/about/` redirect.
 
 ## Deployment
 
-GitHub Pages: build with `npm run build` and publish `dist/` (GitHub Actions, Pages source = GitHub Actions,
-with `CNAME` = `pi.xiaoyunyuan.net` copied by Astro from `public/CNAME`).
+Pushing to `master` triggers `.github/workflows/deploy.yml`, which runs `npm ci` +
+`npm run build` on Node 24 and publishes `dist/` through GitHub Pages. In the
+repository settings, **Pages → Build and deployment → Source** must be set to
+**GitHub Actions** once. `CNAME` = `pi.xiaoyunyuan.net` is copied from `public/CNAME`.
