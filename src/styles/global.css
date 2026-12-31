@@ -81,7 +81,7 @@ section.sec { padding: 42px 0 6px; }
 .contact-line a { color: var(--ink-2); position: relative; }
 .contact-line a + a::before { content: "·"; color: var(--accent); position: absolute; left: -15px; }
 .contact-line a:hover { color: var(--accent); text-decoration: none; }
-.portrait { margin: 0; }
+.portrait { margin: 42px 0 0; }
 .portrait img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 28%; border-radius: 2px; filter: saturate(0.92); }
 .portrait figcaption { font-family: var(--mono); font-size: 11.5px; color: var(--muted); margin-top: 10px; display: flex; justify-content: space-between; gap: 10px; }
 
@@ -220,6 +220,7 @@ details.more .news li:last-child { border-bottom: 0; }
 /* ---------- responsive ---------- */
 @media (max-width: 960px) {
   .hero { grid-template-columns: 1fr; gap: 32px; padding-top: 40px; }
+  .portrait { margin-top: 0; }
   .hero h1 { font-size: 46px; }
   .team-grid, .name-grid { grid-template-columns: repeat(3, 1fr); }
   .hobby .gallery { grid-template-columns: repeat(2, 1fr); }
