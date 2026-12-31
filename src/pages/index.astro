@@ -3,10 +3,11 @@ import Base from '../layouts/Base.astro';
 import NewsList from '../components/NewsList.astro';
 import PublicationItem from '../components/PublicationItem.astro';
 import { recentNews, archivedNews } from '../data/news';
-import { recentPubs } from '../data/publications';
+import { recentPubs, journalPubs } from '../data/publications';
 
-const selected = ['clemens', 'beyondfusion', 'ledet', 'nature2025']
-  .map((slug) => recentPubs.find((p) => p.slug === slug)!)
+const allPubs = [...recentPubs, ...journalPubs];
+const selected = ['beyondfusion', 'pags', 'skinsight', 'lucid', 'nature2025', 'nc2023', 'nbme2022']
+  .map((slug) => allPubs.find((p) => p.slug === slug)!)
   .filter(Boolean);
 ---
 
