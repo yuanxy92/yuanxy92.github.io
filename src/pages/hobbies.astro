@@ -49,6 +49,18 @@ const fitness = [
 ];
 
 const cols = (n: number) => (n >= 4 ? '' : n === 3 ? 'cols-3' : 'cols-2');
+
+const review = {
+  poster: '/images/imgs/fitness_running/2026_year_review.webp',
+  stats: [
+    { label: '卧推', value: '70 kg × 5 × 3', note: '估算 1RM 82 kg' },
+    { label: '深蹲', value: '105 kg × 5 × 5', note: '估算 1RM 123 kg' },
+    { label: '硬拉', value: '140 kg × 1 × 2', note: '1RM 140 kg' },
+    { label: '引体向上', value: '+15 kg × 3 × 3', note: '负重' },
+    { label: '最快 10 km', value: `63'42"`, note: `配速 6'22"/km` },
+    { label: '跑步总里程', value: '97 km', note: '户外 77 km · 跑步机 20 km' },
+  ],
+};
 ---
 
 <Base title="Hobbies" active="hobbies" description="Running and fitness — hobbies of Xiaoyun Yuan.">
@@ -58,6 +70,36 @@ const cols = (n: number) => (n >= 4 ? '' : n === 3 ? 'cols-3' : 'cols-2');
       <h1>Hobbies</h1>
       <p class="page-lede">Running and fitness — where I clear my head and keep pushing limits.</p>
     </header>
+
+    <section class="sec" style="padding-top:26px">
+      <div class="sec-head">
+        <h2>2026 in Review</h2>
+        <span class="aside">AIFit · 2026</span>
+      </div>
+      <div class="review">
+        <figure class="review-poster">
+          <a href={review.poster} target="_blank" rel="noopener noreferrer" aria-label="Open the 2026 training year in review poster">
+            <img src={review.poster} width="1620" height="2160" alt="AIFit 2026 训练年报：力量与跑步年度最佳" decoding="async" />
+          </a>
+          <figcaption>2026 训练年报 · 数据来自 AIFit（2026.07.13 – 12.29）</figcaption>
+        </figure>
+        <div class="review-body">
+          <p class="review-kicker">Training year in review</p>
+          <h3>规律恢复训练半年</h3>
+          <dl class="review-stats">
+            {
+              review.stats.map((s) => (
+                <div>
+                  <dt>{s.label}</dt>
+                  <dd>{s.value}<span>{s.note}</span></dd>
+                </div>
+              ))
+            }
+          </dl>
+          <p class="review-note">点击海报可查看原图。</p>
+        </div>
+      </div>
+    </section>
 
     <section class="sec" style="padding-top:26px">
       <div class="sec-head">

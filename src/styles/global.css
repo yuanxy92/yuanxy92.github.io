@@ -181,6 +181,21 @@ details.more .news li:last-child { border-bottom: 0; }
 .res-list span { color: var(--muted); font-size: 13.5px; }
 
 /* ---------- hobbies ---------- */
+.review { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1fr); gap: 38px; align-items: center; padding: 26px 0 10px; }
+.review-poster { margin: 0; max-width: 470px; }
+.review-poster a { display: block; }
+.review-poster img { width: 100%; height: auto; aspect-ratio: 3 / 4; border: 1px solid var(--rule); border-radius: 2px; background: #fff; }
+.review-poster figcaption { margin-top: 8px; font-size: 12.5px; line-height: 1.5; color: var(--muted); }
+.review-kicker { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+.review-body h3 { font-family: var(--serif); font-weight: 500; font-size: 26px; line-height: 1.3; margin: 0 0 18px; }
+.review-stats { margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-top: 1px solid var(--rule); }
+.review-stats > div { padding: 13px 0 12px; border-bottom: 1px solid var(--rule); }
+.review-stats > div:nth-child(odd) { padding-right: 18px; }
+.review-stats > div:nth-child(even) { padding-left: 18px; border-left: 1px solid var(--rule); }
+.review-stats dt { font-size: 12px; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+.review-stats dd { margin: 0; font-family: var(--serif); font-size: 21px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.review-stats dd span { display: block; font-family: var(--sans); font-size: 12px; line-height: 1.45; color: var(--muted); margin-top: 2px; }
+.review-note { margin: 16px 0 0; font-size: 13px; color: var(--muted); }
 .hobby { padding: 26px 0; border-bottom: 1px solid var(--rule); }
 .hobby .tag { font-family: var(--mono); font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); display: block; margin-bottom: 6px; }
 .hobby h3 { font-family: var(--serif); font-weight: 500; font-size: 24px; margin: 0 0 10px; }
@@ -225,6 +240,7 @@ details.more .news li:last-child { border-bottom: 0; }
   .hero h1 { font-size: 46px; }
   .team-grid, .name-grid { grid-template-columns: repeat(3, 1fr); }
   .hobby .gallery { grid-template-columns: repeat(2, 1fr); }
+  .review { grid-template-columns: minmax(0, 380px) minmax(0, 1fr); gap: 28px; }
   .course { grid-template-columns: 220px 1fr; gap: 24px; }
   .res-list li { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
   .r-item { grid-template-columns: 1fr 220px; gap: 26px; }
@@ -250,6 +266,9 @@ details.more .news li:last-child { border-bottom: 0; }
   .r-item { grid-template-columns: 1fr; gap: 16px; }
   .team-grid, .name-grid { grid-template-columns: repeat(2, 1fr); gap: 22px 16px; }
   .res-list li { grid-template-columns: 1fr; gap: 2px; }
+  .review { grid-template-columns: 1fr; gap: 24px; padding-top: 22px; }
+  .review-poster { width: 100%; max-width: 520px; margin: 0 auto; }
+  .review-stats dd { font-size: 19px; }
   .hobby .gallery img { height: 180px; }
   .hero h1 { font-size: 40px; }
   .hero h1 small { font-size: 19px; }
