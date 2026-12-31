@@ -79,7 +79,7 @@ export const recentPubs: Pub[] = [
     title: 'BeyondFusion: Self-Aligned Latent Diffusion for Calibration-Free Infrared Super-Resolution and Infrared-Visible Fusion',
     titleHref: 'https://ieeexplore.ieee.org/document/11857021/',
     authorsHtml: 'Minchong Chen*, <b>Xiaoyun Yuan*✉</b>, Minyu Cao, Jianing Zhang, Jun Zhang, Shuyang Liu✉, Xiaokang Yang',
-    venue: 'IEEE TPAMI 2026',
+    venue: 'IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI) 2026',
     note: 'arXiv:2607.24110',
     thumb: '/mypaper/paper_icon/beyondfusion.png',
     links: [
